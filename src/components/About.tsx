@@ -6,9 +6,7 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic quis
-          dolores numquam iusto Ratione earum ducimus autem id iure pariatur
-          dolorum quae maiores.
+          Abhay Kumar is a Video Editor and Graphic Designer with 4+ years of experience in video editing, motion graphics, and design. He has worked with digital and advertising agencies and is skilled in Adobe tools like Premiere Pro, Photoshop, and After Effects. Creative and detail-oriented, he is currently pursuing higher education while continuing to grow his skills.
         </p>
       </div>
     </div>
